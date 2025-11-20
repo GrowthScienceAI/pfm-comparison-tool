@@ -65,7 +65,7 @@ function App() {
                         <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
                             P
                         </div>
-                        <h1 className="text-xl font-bold tracking-tight">PFM Comparison</h1>
+                        <h1 className="text-xl font-bold tracking-tight">PFM App Comparison Tool</h1>
                     </div>
                     <div className="text-sm text-slate-500">
                         {selectedApp ? 'App View' : selectedFeatures.length > 0 ? 'Filter Mode' : 'Explore'}
